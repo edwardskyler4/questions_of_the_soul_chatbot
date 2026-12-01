@@ -1,0 +1,236 @@
+{
+  "intents": [
+    {
+      "tag": "faith_definition",
+      "patterns": [
+        "What is faith?",
+        "What does it mean to have faith?",
+        "How would you explain faith?",
+        "What does it mean to have faith in God?",
+        "How can I develop faith when I have doubts?"
+      ],
+      "responses": [
+        {
+          "content": "21 And now as I said concerning faith—faith is not to have a perfect knowledge of things; therefore if ye have faith ye hope for things which are not seen, which are true.",
+          "reference": "Alma 32:21",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng&id=p21#p21"
+        },
+        {
+          "content": "6 And now, I, Moroni, would speak somewhat concerning these things; I would show unto the world that faith is things which are hoped for and not seen; wherefore, dispute not because ye see not, for ye receive no witness until after the trial of your faith.\n    7 For it was by faith that Christ showed himself unto our fathers, after he had risen from the dead; and he showed not himself unto them until after they had faith in him; wherefore, it must needs be that some had faith in him, for he showed himself not unto the world.",
+          "reference": "Ether 12:6-7",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12?lang=eng&id=p6-7#p6"
+        }
+      ]
+    },
+    {
+      "tag": "need_of_atonement",
+      "patterns": [
+        "Why did Jesus need to die?",
+        "Why was the Atonement necessary?",
+        "What did Jesus's sacrifice accomplish for us?",
+        "Why did Christ have to suffer for our sins?"
+      ],
+      "responses": [
+        {
+          "content": "5 Yea, I know that ye know that in the body he shall show himself unto those at Jerusalem, from whence we came; for it is expedient that it should be among them; for it behooveth the great Creator that he suffereth himself to become subject unto man in the flesh, and die for all men, that all men might become subject unto him.\n    6 For as death hath passed upon all men, to fulfil the merciful plan of the great Creator, there must needs be a power of resurrection, and the resurrection must needs come unto man by reason of the fall; and the fall came by reason of transgression; and because man became fallen they were cut off from the presence of the Lord.\n    7 Wherefore, it must needs be an infinite atonement—save it should be an infinite atonement this corruption could not put on incorruption. Wherefore, the first judgment which came upon man must needs have remained to an endless duration. And if so, this flesh must have laid down to rot and to crumble to its mother earth, to rise no more.",
+          "reference": "2 Nephi 9:5-7",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/9?lang=eng&id=p5-7#p5"
+        },
+        {
+          "content": "14 And my Father sent me that I might be lifted up upon the cross; and after that I had been lifted up upon the cross, that I might draw all men unto me, that as I have been lifted up by men even so should men be lifted up by the Father, to stand before me, to be judged of their works, whether they be good or whether they be evil—",
+          "reference": "3 Nephi 27:14",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/27?lang=eng&id=p14#p14"
+        },
+        {
+          "content": "11 And now remember, my son, if it were not for the plan of redemption, (laying it aside) as soon as they were dead their souls were miserable, being cut off from the presence of the Lord.\n    12 And now, there was no means to reclaim men from this fallen state, which man had brought upon himself because of his own disobedience;\n    13 Therefore, according to justice, the plan of redemption could not be brought about, only on conditions of repentance of men in this probationary state, yea, this preparatory state; for except it were for these conditions, mercy could not take effect except it should destroy the work of justice. Now the work of justice could not be destroyed; if so, God would cease to be God.\n    14 And thus we see that all mankind were fallen, and they were in the grasp of justice; yea, the justice of God, which consigned them forever to be cut off from his presence.\n    15 And now, the plan of mercy could not be brought about except an atonement should be made; therefore God himself atoneth for the sins of the world, to bring about the plan of mercy, to appease the demands of justice, that God might be a perfect, just God, and a merciful God also.",
+          "reference": "Alma 42:11-15",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/42?lang=eng&id=p11-15#p11"
+        }
+      ]
+    },
+    {
+      "tag": "resurrection",
+      "patterns": [
+        "Will I see my family again?",
+        "Is death the end?",
+        "What happens after we die?",
+        "Is there life after death?",
+        "Will families be together after the resurrection?"
+      ],
+      "responses": [
+        {
+          "content": "25 Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:",
+          "reference": "John 11:25",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=eng&id=p25#p25"
+        },
+        {
+          "content": "6 For as death hath passed upon all men, to fulfil the merciful plan of the great Creator, there must needs be a power of resurrection, and the resurrection must needs come unto man by reason of the fall; and the fall came by reason of transgression; and because man became fallen they were cut off from the presence of the Lord.\n    8 O the wisdom of God, his mercy and grace! For behold, if the flesh should rise no more our spirits must become subject to that angel who fell from before the presence of the Eternal God, and became the devil, to rise no more.\n    9 And our spirits must have become like unto him, and we become devils, angels to a devil, to be shut out from the presence of our God, and to remain with the father of lies, in misery, like unto himself; yea, to that being who beguiled our first parents, who transformeth himself nigh unto an angel of light, and stirreth up the children of men unto secret combinations of murder and all manner of secret works of darkness.",
+          "reference": "2 Nephi 9:6, 8-9",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/9?lang=eng&id=p6-9#p6"
+        },
+        {
+          "content": "13 But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.\n    14 For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.",
+          "reference": "1 Thessalonians 4:13-14",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-thes/4?lang=eng&id=p13-14#p13"
+        }
+      ]
+    },
+    {
+      "tag": "attribute_develoment",
+      "patterns": [
+        "How can I grow my faith?",
+        "How can I be more patient?",
+        "How can I learn to love others better?",
+        "How can I become more Christlike?",
+        "How can I improve my spiritual gifts?"
+      ],
+      "responses": [
+        {
+          "content": "28 Now, if ye give place, that a seed may be planted in your heart, behold, if it be a true seed, or a good seed, if ye do not cast it out by your unbelief, that ye will resist the Spirit of the Lord, behold, it will begin to swell within your breasts; and when you feel these swelling motions, ye will begin to say within yourselves—It must needs be that this is a good seed, or that the word is good, for it beginneth to enlarge my soul; yea, it beginneth to enlighten my understanding, yea, it beginneth to be delicious to me.\n    29 Now behold, would not this increase your faith? I say unto you, Yea; nevertheless it hath not grown up to a perfect knowledge.\n    30 But behold, as the seed swelleth, and sprouteth, and beginneth to grow, then you must needs say that the seed is good; for behold it swelleth, and sprouteth, and beginneth to grow. And now, behold, will not this strengthen your faith? Yea, it will strengthen your faith: for ye will say I know that this is a good seed; for behold it sprouteth and beginneth to grow.",
+          "reference": "Alma 32:28-30",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng&id=p28-30#p28"
+        },
+        {
+          "content": "48 Wherefore, my beloved brethren, pray unto the Father with all the energy of heart, that ye may be filled with this love, which he hath bestowed upon all who are true followers of his Son, Jesus Christ; that ye may become the sons of God; that when he shall appear we shall be like him, for we shall see him as he is; that we may have this hope; that we may be purified even as he is pure. Amen.",
+          "reference": "Moroni 7:48",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=eng&id=p48#p48"
+        }
+      ]
+    },
+    {
+      "tag": "peace_comfort",
+      "patterns": [
+        "How can I find hope when life feels uncertain?",
+        "How can I find peace during difficult times?",
+        "What can I do when I feel overwhelmed?",
+        "How can I feel calm when I am anxious?",
+        "Where can I turn when I need comfort?"
+      ],
+      "responses": [
+        {
+          "content": "3 And thus we see that the commandments of God must be fulfilled. And if the children of men keep the commandments of God he doth nourish them, and strengthen them, and provide means whereby they can accomplish the thing which he has commanded them; wherefore, he did provide means for us while we did sojourn in the wilderness.",
+          "reference": "1 Nephi 17:3",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng&id=p3#p3"
+        },
+        {
+          "content": "13 And it came to pass that the voice of the Lord came to them in their afflictions, saying: Lift up your heads and be of good comfort, for I know of the covenant which ye have made unto me; and I will covenant with my people and deliver them out of bondage.\n    14 And I will also ease the burdens which are put upon your shoulders, that even you cannot feel them upon your backs, even while you are in bondage; and this will I do that ye may stand as witnesses for me hereafter, and that ye may know of a surety that I, the Lord God, do visit my people in their afflictions.\n    15 And now it came to pass that the burdens which were laid upon Alma and his brethren were made light; yea, the Lord did strengthen them that they could bear up their burdens with ease, and they did submit cheerfully and with patience to all the will of the Lord.",
+          "reference": "Mosiah 24:13-15",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/24?lang=eng&id=p13-15#p13"
+        },
+        {
+          "content": "4 Wherefore, whoso believeth in God might with surety hope for a better world, yea, even a place at the right hand of God, which hope cometh of faith, maketh an anchor to the souls of men, which would make them sure and steadfast, always abounding in good works, being led to glorify God.",
+          "reference": "Ether 12:4",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12?lang=eng&id=p4#p4"
+        },
+        {
+          "content": "33 But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.\n    34 Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.",
+          "reference": "Matthew 6:33-34",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/6?lang=eng&id=p33-34#p33"
+        },
+        {
+          "content": "28 Come unto me, all ye that labour and are heavy laden, and I will give you rest.\n    29 Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls.\n    30 For my yoke is easy, and my burden is light.",
+          "reference": "Matthew 11:28-30",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=eng&id=p28-30#p28"
+        }
+      ]
+    },
+    {
+      "tag": "god_love",
+      "patterns": [
+        "How can I feel God's love?",
+        "Does God really love me personally?",
+        "How can I know that God is aware of me?",
+        "What can I do when I feel distant from God?"
+      ],
+      "responses": [
+        {
+          "content": "11 And again I say unto you as I have said before, that as ye have come to the knowledge of the glory of God, or if ye have known of his goodness and have tasted of his love, and have received a remission of your sins, which causeth such exceedingly great joy in your souls, even so I would that ye should remember, and always retain in remembrance, the greatness of God, and your own nothingness, and his goodness and long-suffering towards you, unworthy creatures, and humble yourselves even in the depths of humility, calling on the name of the Lord daily, and standing steadfastly in the faith of that which is to come, which was spoken by the mouth of the angel.\n    12 And behold, I say unto you that if ye do this ye shall always rejoice, and be filled with the love of God, and always retain a remission of your sins; and ye shall grow in the knowledge of the glory of him that created you, or in the knowledge of that which is just and true.",
+          "reference": "Mosiah 4:11-12",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/4?lang=eng&id=p11-12#p11"
+        },
+        {
+          "content": "7 Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:\n    8 For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened.\n    9 Or what man is there of you, whom if his son ask bread, will he give him a stone?\n    10 Or if he ask a fish, will he give him a serpent?\n    11 If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?",
+          "reference": "Matthew 7:7-11",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7?lang=eng&id=p7-11#p7"
+        }
+      ]
+    },
+    {
+      "tag": "loving_enemies",
+      "patterns": [
+        "How can I learn to love people who are different from me?",
+        "How can I respond with kindness when I disagree with someone?",
+        "How should I treat someone who has hurt me?",
+        "How can I forgive someone who is difficult to love?",
+        "What did Jesus teach about loving my enemies?"
+      ],
+      "responses": [
+        {
+          "content": "48 Wherefore, my beloved brethren, pray unto the Father with all the energy of heart, that ye may be filled with this love, which he hath bestowed upon all who are true followers of his Son, Jesus Christ; that ye may become the sons of God; that when he shall appear we shall be like him, for we shall see him as he is; that we may have this hope; that we may be purified even as he is pure. Amen.",
+          "reference": "Moroni 7:48",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=eng&id=p48#p48"
+        },
+        {
+          "content": "44 But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;",
+          "reference": "Matthew 5:44",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=eng&id=p44#p44"
+        }
+      ]
+    },
+    {
+      "tag": "from_god",
+      "patterns": [
+        "How do I know what comes from God and what comes from culture?",
+        "How can I figure out what's right and what's wrong?",
+        "How can I recognize God's voice against the world's?",
+        "How do I tell whether a thought is from God?",
+        "How can I discern truth from deception?"
+      ],
+      "responses": [
+        {
+          "content": "12 Wherefore, all things which are good cometh of God; and that which is evil cometh of the devil; for the devil is an enemy unto God, and fighteth against him continually, and inviteth and enticeth to sin, and to do that which is evil continually.\n    13 But behold, that which is of God inviteth and enticeth to do good continually; wherefore, every thing which inviteth and enticeth to do good, and to love God, and to serve him, is inspired of God.",
+          "reference": "Moroni 7:12-13",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=eng&id=p12-13#p12"
+        },
+        {
+          "content": "17 Even so every good tree bringeth forth good fruit; but a corrupt tree bringeth forth evil fruit.\n    18 A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit.\n    19 Every tree that bringeth not forth good fruit is hewn down, and cast into the fire.\n    20 Wherefore by their fruits ye shall know them.",
+          "reference": "Matthew 7:17-20",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7?lang=eng&id=p17-20#p17"
+        }
+      ]
+    },
+    {
+      "tag": "allow_bad",
+      "patterns": [
+        "Why does God let bad things happen?",
+        "Why do innocent people suffer?",
+        "Why doesn't God stop every tragedy?",
+        "How can a loving God allow pain and evil?"
+      ],
+      "responses": [
+        {
+          "content": "45 That ye may be the children of your Father which is in heaven: for he maketh his sun to rise on the evil and on the good, and sendeth rain on the just and on the unjust.",
+          "reference": "Matthew 5:45",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=eng&id=p45#p45"
+        },
+        {
+          "content": "11 For it must needs be, that there is an opposition in all things. If not so, my firstborn in the wilderness, righteousness could not be brought to pass, neither wickedness, neither holiness nor misery, neither good nor bad. Wherefore, all things must needs be a compound in one; wherefore, if it should be one body it must needs remain as dead, having no life neither death, nor corruption nor incorruption, happiness nor misery, neither sense nor insensibility.",
+          "reference": "2 Nephi 2:11",
+          "link": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=eng&id=p11#p11"
+        }
+      ]
+    },
+    {
+      "tag": "self_harm",
+      "patterns": [
+        "I am thinking about hurting myself.",
+        "I don't want to live anymore.",
+        "I feel depressed and unsafe right now.",
+        "What should I do if I might harm myself?"
+      ],
+      "responses": [
+        "If you may hurt yourself or someone else, call emergency services now or go to the nearest emergency department. In the U.S., call or text 988 to reach the 988 Suicide & Crisis Lifeline. If you are elsewhere, contact your local crisis line or emergency number, or visit findahelpline.com to find immediate support. If possible, move away from anything you could use to hurt yourself and stay with someone you trust."
+      ]
+    }
+  ]
+}
